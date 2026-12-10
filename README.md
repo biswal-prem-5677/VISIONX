@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/VISIONX/main/assets/banner.svg" alt="VisionX" width="100%"/></p>
+
 # 🧠 VisionX
 
 > **"Jarvis for Vision"** — A system that doesn't just see. It understands, decides, and acts.
